@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tom Blogs Gateway</title>
-  <meta name="description" content="Root entry for github-pages.tom-blogs.top" />
+  <title>Tom Projects Gateway</title>
+  <meta name="description" content="Reader-facing gateway for Linfeng (Tom) Liu's GitHub Pages projects and experiments." />
   <style>
     :root {
       --bg: #0b1220;
@@ -151,6 +151,17 @@
       font-size: 0.95rem;
     }
 
+    .card a {
+      color: #7dd3fc;
+      text-decoration: none;
+      border-bottom: 1px dashed rgba(125, 211, 252, 0.45);
+    }
+
+    .card a:hover {
+      color: #bae6fd;
+      border-bottom-color: rgba(186, 230, 253, 0.85);
+    }
+
     .col-7 { grid-column: span 7; }
     .col-5 { grid-column: span 5; }
     .col-12 { grid-column: span 12; }
@@ -239,25 +250,40 @@
 <body>
   <main class="container">
     <section class="hero">
-      <span class="tag">GitHub Pages Gateway</span>
-      <h1>Welcome to Tom's Main Pages Entry</h1>
+      <span class="tag">Tom's Projects Gateway</span>
+      <h1>Linfeng (Tom) Liu 项目入口</h1>
       <p class="subtitle">
-        This root page is served from <strong>github-pages.tom-blogs.top</strong>. Use it as the central entrance,
-        and route each project page with <strong>/project-name</strong> paths.
+        你现在访问的是 <strong>github-pages.tom-blogs.top</strong>。这是 Tom 对外公开项目的统一入口，
+        用来集中展示他的 AI Agent 实验、工具页面和独立项目站点。
       </p>
       <div class="actions">
-        <a class="btn primary" href="https://github.com/Tom-0727" target="_blank" rel="noreferrer">Open GitHub Profile</a>
-        <a class="btn ghost" href="https://github.com/Tom-0727/tom-0727.github.io" target="_blank" rel="noreferrer">Open This Repo</a>
+        <a class="btn primary" href="https://www.tom-blogs.top/about/" target="_blank" rel="noreferrer">认识 Tom</a>
+        <a class="btn ghost" href="https://www.tom-blogs.top/" target="_blank" rel="noreferrer">访问主站</a>
       </div>
     </section>
 
     <section class="grid">
       <article class="card col-7">
-        <h2>How routing works</h2>
+        <h2>关于 Tom</h2>
         <p>
-          You bind your custom domain to the main repository, and all other project pages can be accessed
-          under the same domain namespace.
+          Linfeng (Tom) Liu 是一名 AI Agent Engineer，长期关注 AGI 的演进方向，
+          尤其是记忆、历史一致性与持续成长在智能体中的落地方式。
         </p>
+        <ul>
+          <li>核心关注：可长期协作、可持续演化的 AI 员工 / Agents 系统。</li>
+          <li>研究方向：让智能体在时间维度上积累经验、置信度与身份特征。</li>
+          <li>更多背景：可通过 About 页面了解他的完整思考与实践脉络。</li>
+        </ul>
+      </article>
+
+      <article class="card col-5">
+        <h2>这个域名是做什么的</h2>
+        <div class="status"><i></i><span>项目入口已就绪</span></div>
+        <ul>
+          <li>这是 Tom 的 GitHub Pages 子域名入口。</li>
+          <li>用于统一承载并分发多个项目页面。</li>
+          <li>访问路径通常是：域名 + 项目名。</li>
+        </ul>
         <div class="route">
           <code>https://github-pages.tom-blogs.top/</code>
           <code>https://github-pages.tom-blogs.top/project-a</code>
@@ -265,28 +291,18 @@
         </div>
       </article>
 
-      <article class="card col-5">
-        <h2>Current gateway status</h2>
-        <div class="status"><i></i><span>Root entry is live-ready</span></div>
-        <ul>
-          <li>Single front door for all your pages projects</li>
-          <li>Cleaner public links for sharing</li>
-          <li>Simple extension path for future navigation</li>
-        </ul>
-      </article>
-
       <article class="card col-12">
-        <h2>Suggested next upgrades</h2>
+        <h2>你可以从这里开始</h2>
         <ul>
-          <li>Add direct links to your deployed project repositories.</li>
-          <li>Add a tiny deployment timeline or changelog section.</li>
-          <li>Enable analytics (e.g., Plausible or GA) for page traffic visibility.</li>
-          <li>Add a language switcher if your audience is mixed CN/EN.</li>
+          <li><a href="https://www.tom-blogs.top/about/" target="_blank" rel="noreferrer">阅读 About</a>：快速了解作者与研究主线。</li>
+          <li><a href="https://www.tom-blogs.top/" target="_blank" rel="noreferrer">进入主站</a>：查看博客文章与长期项目记录。</li>
+          <li><a href="https://github.com/Tom-0727" target="_blank" rel="noreferrer">访问 GitHub</a>：浏览所有公开仓库与代码实现。</li>
+          <li>在本域名下继续访问具体项目页：<code>/项目名</code>。</li>
         </ul>
       </article>
     </section>
 
-    <p class="footer">Built for github-pages.tom-blogs.top • root index for all Tom Pages projects</p>
+    <p class="footer">github-pages.tom-blogs.top • Tom 的公开项目统一入口</p>
   </main>
 
   <script>
